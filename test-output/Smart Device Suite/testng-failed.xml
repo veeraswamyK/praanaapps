@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Smart Device Suite]">
+  <test thread-count="2" parallel="tests" name="192.168.1.51:37959 - mobile.tests.companionLoginTest(failed)">
+    <parameter name="appType" value="Companion"/>
+    <parameter name="udid" value="192.168.1.51:37959"/>
+    <parameter name="platform" value="Android"/>
+    <parameter name="systemPort" value="8201"/>
+    <classes>
+      <class name="mobile.tests.companionLoginTest">
+        <methods>
+          <include name="createData"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testValidLogin"/>
+        </methods>
+      </class> <!-- mobile.tests.companionLoginTest -->
+    </classes>
+  </test> <!-- 192.168.1.51:37959 - mobile.tests.companionLoginTest(failed) -->
+  <test thread-count="2" parallel="tests" name="192.168.1.51:37959 - mobile.tests.GuideAppLoginTest(failed)">
+    <parameter name="appType" value="Guide"/>
+    <parameter name="udid" value="192.168.1.51:37959"/>
+    <parameter name="platform" value="Android"/>
+    <parameter name="systemPort" value="8201"/>
+    <classes>
+      <class name="mobile.tests.GuideAppLoginTest">
+        <methods>
+          <include name="createData"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testValidLogin"/>
+        </methods>
+      </class> <!-- mobile.tests.GuideAppLoginTest -->
+    </classes>
+  </test> <!-- 192.168.1.51:37959 - mobile.tests.GuideAppLoginTest(failed) -->
+  <test thread-count="2" parallel="tests" name="emulator-5554 - mobile.tests.companionLoginTest(failed)">
+    <parameter name="appType" value="Companion"/>
+    <parameter name="udid" value="emulator-5554"/>
+    <parameter name="platform" value="Android"/>
+    <parameter name="systemPort" value="8202"/>
+    <classes>
+      <class name="mobile.tests.companionLoginTest">
+        <methods>
+          <include name="createData"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testValidLogin"/>
+        </methods>
+      </class> <!-- mobile.tests.companionLoginTest -->
+    </classes>
+  </test> <!-- emulator-5554 - mobile.tests.companionLoginTest(failed) -->
+  <test thread-count="2" parallel="tests" name="emulator-5554 - mobile.tests.GuideAppLoginTest(failed)">
+    <parameter name="appType" value="Guide"/>
+    <parameter name="udid" value="emulator-5554"/>
+    <parameter name="platform" value="Android"/>
+    <parameter name="systemPort" value="8202"/>
+    <classes>
+      <class name="mobile.tests.GuideAppLoginTest">
+        <methods>
+          <include name="createData"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testValidLogin"/>
+        </methods>
+      </class> <!-- mobile.tests.GuideAppLoginTest -->
+    </classes>
+  </test> <!-- emulator-5554 - mobile.tests.GuideAppLoginTest(failed) -->
+</suite> <!-- Failed suite [Smart Device Suite] -->

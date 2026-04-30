@@ -1,0 +1,6 @@
+{
+  "title": "{{RANDOMSTRING}}",
+  "price": "{{RANDOMFLOAT}}",
+  "description": "{{RANDOMSTRING}}",
+  "category": "{{RANDOMSTRING}}"
+}

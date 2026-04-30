@@ -1,0 +1,44 @@
+name: Praana Automation Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      executionType:
+        description: Execution Type
+        required: true
+        default: cloud
+        type: choice
+        options:
+          - cloud
+          - local-real
+          - hybrid
+
+      groups:
+        description: TestNG Groups (smoke | regression | api)
+        required: false
+        default: smoke
+        type: string
+
+jobs:
+  automation-tests:
+    runs-on: windows-latest
+    environment: browserstack
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Run Tests
+        run: |
+          mvn clean test \
+            -DexecutionType=${{ github.event.inputs.executionType }} \
+            -Dgroups=${{ github.event.inputs.groups }} \
+            -DbsUser=${{ secrets.BS_USER }} \
+            -DbsKey=${{ secrets.BS_KEY }} \
+            -DbsAppId=${{ secrets.BS_APP_ID }}

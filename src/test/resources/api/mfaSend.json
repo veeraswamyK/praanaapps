@@ -1,0 +1,15 @@
+{
+  "via": "mobile",
+  "verifyAndSend": false,
+  "message": {
+    "key": "ahc.login.mobile",
+    "params": {
+      "ahcApp": "AarogyaTech Health Companion"
+    }
+  },
+  "sendTo": {
+    "countryCode": "+91",
+    "mobile": "9059917150"
+  },
+  "appName": "praanaCompanion"
+}

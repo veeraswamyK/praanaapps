@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="2" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-23T18:42:08 IST" name="Stable Multi Device Suite" finished-at="2026-04-23T18:43:58 IST" duration-ms="110100">
+    <groups>
+      <group name="regression">
+        <method signature="CompanionAppTest.testValidLogin()[pri:0, instance:mobile.tests.CompanionAppTest@78047b92]" name="testValidLogin" class="mobile.tests.CompanionAppTest"/>
+        <method signature="GuideAppTest.testValidLogin()[pri:0, instance:mobile.tests.GuideAppTest@fdefd3f]" name="testValidLogin" class="mobile.tests.GuideAppTest"/>
+        <method signature="CompanionAppTest.testValidLogin()[pri:0, instance:mobile.tests.CompanionAppTest@1fe20588]" name="testValidLogin" class="mobile.tests.CompanionAppTest"/>
+        <method signature="GuideAppTest.testValidLogin()[pri:0, instance:mobile.tests.GuideAppTest@77167fb7]" name="testValidLogin" class="mobile.tests.GuideAppTest"/>
+      </group> <!-- regression -->
+    </groups>
+    <test started-at="2026-04-23T18:42:08 IST" name="Device-192.168.1.51:37959" finished-at="2026-04-23T18:43:54 IST" duration-ms="106724">
+      <class name="mobile.tests.GuideAppTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:mobile.tests.GuideAppTest@fdefd3f]" started-at="2026-04-23T18:43:00 IST" name="setUp" finished-at="2026-04-23T18:43:14 IST" duration-ms="14038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Android]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[192.168.1.51:37959]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:0, instance:mobile.tests.GuideAppTest@fdefd3f]" started-at="2026-04-23T18:43:14 IST" name="testValidLogin" finished-at="2026-04-23T18:43:53 IST" duration-ms="39013" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[login failed expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: login failed expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at mobile.tests.GuideAppTest.testValidLogin(GuideAppTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:mobile.tests.GuideAppTest@fdefd3f]" started-at="2026-04-23T18:43:53 IST" name="tearDown" finished-at="2026-04-23T18:43:54 IST" duration-ms="1524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- mobile.tests.GuideAppTest -->
+      <class name="mobile.tests.CompanionAppTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:mobile.tests.CompanionAppTest@78047b92]" started-at="2026-04-23T18:42:08 IST" name="setUp" finished-at="2026-04-23T18:42:29 IST" duration-ms="21585" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Android]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[192.168.1.51:37959]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:0, instance:mobile.tests.CompanionAppTest@78047b92]" started-at="2026-04-23T18:42:29 IST" name="testValidLogin" finished-at="2026-04-23T18:42:59 IST" duration-ms="29169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:mobile.tests.CompanionAppTest@78047b92]" started-at="2026-04-23T18:42:59 IST" name="tearDown" finished-at="2026-04-23T18:43:00 IST" duration-ms="1322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- mobile.tests.CompanionAppTest -->
+    </test> <!-- Device-192.168.1.51:37959 -->
+    <test started-at="2026-04-23T18:42:08 IST" name="Device-emulator-5554" finished-at="2026-04-23T18:43:58 IST" duration-ms="110100">
+      <class name="mobile.tests.GuideAppTest">
+        <test-method is-config="true" signature="createData()[pri:0, instance:mobile.tests.GuideAppTest@77167fb7]" started-at="2026-04-23T18:42:06 IST" name="createData" finished-at="2026-04-23T18:42:08 IST" duration-ms="1289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createData -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:mobile.tests.GuideAppTest@77167fb7]" started-at="2026-04-23T18:43:02 IST" name="setUp" finished-at="2026-04-23T18:43:16 IST" duration-ms="14564" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Android]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[8202]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:0, instance:mobile.tests.GuideAppTest@77167fb7]" started-at="2026-04-23T18:43:16 IST" name="testValidLogin" finished-at="2026-04-23T18:43:57 IST" duration-ms="40307" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[login failed expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: login failed expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at mobile.tests.GuideAppTest.testValidLogin(GuideAppTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:mobile.tests.GuideAppTest@77167fb7]" started-at="2026-04-23T18:43:57 IST" name="tearDown" finished-at="2026-04-23T18:43:58 IST" duration-ms="1252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- mobile.tests.GuideAppTest -->
+      <class name="mobile.tests.CompanionAppTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:mobile.tests.CompanionAppTest@1fe20588]" started-at="2026-04-23T18:42:08 IST" name="setUp" finished-at="2026-04-23T18:42:33 IST" duration-ms="24976" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Android]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[8202]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:0, instance:mobile.tests.CompanionAppTest@1fe20588]" started-at="2026-04-23T18:42:33 IST" name="testValidLogin" finished-at="2026-04-23T18:43:00 IST" duration-ms="27345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:mobile.tests.CompanionAppTest@1fe20588]" started-at="2026-04-23T18:43:00 IST" name="tearDown" finished-at="2026-04-23T18:43:02 IST" duration-ms="1593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- mobile.tests.CompanionAppTest -->
+    </test> <!-- Device-emulator-5554 -->
+  </suite> <!-- Stable Multi Device Suite -->
+</testng-results>

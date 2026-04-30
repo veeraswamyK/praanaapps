@@ -35,10 +35,12 @@ jobs:
           java-version: 21
 
       - name: Run Tests
+        shell: bash
         run: |
           mvn clean test \
             -DexecutionType=${{ github.event.inputs.executionType }} \
             -Dgroups=${{ github.event.inputs.groups }} \
             -DbsUser=${{ secrets.BS_USER }} \
             -DbsKey=${{ secrets.BS_KEY }} \
-            -DbsAppId=${{ secrets.BS_APP_ID }}
+            -DbsAppId=${{ secrets.BS_APP_ID }} \
+            -DbsOtherAppId=${{ secrets.BS_OTHER_APP_ID }}
